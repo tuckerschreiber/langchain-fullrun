@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-fullrun"
+version = "0.1.0"
+description = "LangChain integration for Fullrun — manage Google Ads from AI agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "Tucker Schreiber", email = "schreibertuc@gmail.com" },
+]
+keywords = [
+    "langchain",
+    "google-ads",
+    "ppc",
+    "ai-agent",
+    "fullrun",
+    "advertising",
+    "mcp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "langchain-core>=0.3.0",
+    "httpx>=0.25.0",
+]
+
+[project.urls]
+Homepage = "https://www.fullrun.app"
+Repository = "https://github.com/tuckerschreiber/langchain-fullrun"
+Documentation = "https://www.fullrun.app/cli"
